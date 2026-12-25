@@ -6,7 +6,7 @@ A browser extension for Firefox and Chrome that finds JavaScript and CSS sourcem
 
 ## Install
 
-<a href="https://go8.eu/app/sourcemap-detector"><img src=".github/go8-firefox-chromium.svg" alt="Download from go8 for Firefox and Chromium" height="48"></a>
+<a href="https://go8.eu/app/sourcemap-detector"><img src="https://go8.eu/badge/sourcemap-detector.svg" alt="Download from go8" height="48"></a>
 
 - **go8:** [Sourcemap Detector on go8](https://go8.eu/app/sourcemap-detector) (Firefox and Chromium)
 - **Firefox:** [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/sourcemap-detector/)
